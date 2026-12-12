@@ -1,2 +1,2 @@
-# AI-CAREER-ASSISTENT
-An AI-powered personal career assistant that guides users with job recommendations, career paths, resume improvement, interview preparation, and skill development.
+# AI-CAREER-ASSISTANT
+An AI-powered Career Assistant that helps users with personalized job recommendations, career path guidance, resume optimization, interview preparation, and skill development.
